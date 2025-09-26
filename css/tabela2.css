@@ -1,0 +1,19 @@
+ *{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+table{
+    margin: 20px;
+    width: 30%;
+    border-collapse: collapse;
+    border: 3px #000000 solid;
+}
+tr:nth-child(even){
+background-color: #66fff0;
+color: #000000;
+}
+tr:th-child(odd){
+    background-color:#ffffff;
+    color: #0000;
+}
